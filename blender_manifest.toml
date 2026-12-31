@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "autodoctor_chassis"
+version = "0.1.0"
+name = "AutoDoctor Chassis"
+tagline = "Build a vehicle chassis and highlight systems or ignition coils"
+maintainer = "stanik33"
+type = "add-on"
+tags = ["Modeling", "Add Mesh"]
+blender_version_min = "4.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+# Blender always adds blender_manifest.toml to the archive.
+paths = ["__init__.py", "chassis.py", "LICENSE"]
